@@ -1,0 +1,6 @@
+{
+    "appService.showBuildDuringDeployPrompt": false,
+    "appService.deploySubpath": ".", 
+    "python.pythonPath": ".venv/bin/python",
+    "appService.defaultWebAppToDeploy" : "/subscriptions/86a4e52e-8910-4ee1-a33e-ffe47f662922/resourceGroups/MoonStars_group/providers/Microsoft.Web/sites/MoonStars"
+}
